@@ -1,7 +1,16 @@
 
 # Sortify — Edukasi Pilah Sampah (AI & Blockchain)
 
-Tangkapan layar antarmuka aplikasi **Sortify** (Kelompok 6) menggunakan data demo.
+**Sortify** adalah aplikasi web edukasi pemilahan sampah yang menggabungkan klasifikasi citra berbasis AI (MobileNetV2 CNN & SVM), penjelasan edukatif (Gemini LLM dengan *fallback* katalog lokal), serta koleksi kartu edukasi *semi-fungible* berstandar **ERC-1155** di jaringan **Ethereum Sepolia Testnet** dengan metadata terdesentralisasi di **Pinata IPFS**.
+
+### Ringkasan Fitur & Teknologi
+* **Klasifikasi AI & Edukasi:** FastAPI, PyTorch (MobileNetV2), scikit-learn (SVM), dan Google Gemini dengan *grounded prompting*.
+* **Human-in-the-Loop:** Rekomendasi AI bersifat *off-chain*; kurator dapat meninjau atau mengoreksi kategori final sebelum menandatangani pencetakan kartu.
+* **Web3 & Koleksi Kartu:** React, Vite, Tailwind CSS, Ethers.js v6, MetaMask, Solidity ERC-1155 (`SortifyCards`), dan Pinata IPFS.
+
+> *Catatan: Seluruh tangkapan layar di bawah menggunakan data demo.*
+
+---
 
 ## 🖼️ Screenshot Antarmuka
 
